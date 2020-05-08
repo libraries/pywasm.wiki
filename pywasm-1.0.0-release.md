@@ -25,7 +25,7 @@ So, what is pywasm? In short, pywasm is a WebAssembly interpreter written in pur
 
 # The future
 
--Thinking about the JIT or AOT plan. Although there are preliminary attempts, it needs foreign aid!
--WASI (WebAssembly System Interface), but wait until the specification is stable.
--Multi-threading and multi-return value support, also wait for the specification to be merged into the wasm core spec.
+- Thinking about the JIT or AOT plan. Although there are preliminary attempts, it needs foreign aid!
+- WASI (WebAssembly System Interface), but wait until the specification is stable.
+- Multi-threading and multi-return value support, also wait for the specification to be merged into the wasm core spec.
 
