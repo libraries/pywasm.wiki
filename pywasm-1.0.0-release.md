@@ -20,8 +20,8 @@ So, what is pywasm? In short, pywasm is a WebAssembly interpreter written in pur
 
 # Interesting applications of pywasm
 
--[https://github.com/dholth/zstdpy/](https://github.com/dholth/zstdpy/). Use pywasm as the runtime to execute zstd compression algorithm, the author Daniel Holth is pypa (Python official package management Tool) one of the members.
--[https://github.com/mohanson/pywasm_assemblyscript](https://github.com/mohanson/pywasm_assemblyscript). AssemblyScript can now run not only on the browser, but also in Python! Only one npm command , Don't try it?
+- [https://github.com/dholth/zstdpy/](https://github.com/dholth/zstdpy/). Use pywasm as the runtime to execute zstd compression algorithm, the author Daniel Holth is pypa (Python official package management Tool) one of the members.
+- [https://github.com/mohanson/pywasm_assemblyscript](https://github.com/mohanson/pywasm_assemblyscript). AssemblyScript can now run not only on the browser, but also in Python! Only one npm command , Don't try it?
 
 # The future
 
